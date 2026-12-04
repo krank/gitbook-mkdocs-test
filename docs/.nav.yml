@@ -1,6 +1,0 @@
-ignore:
-- '*.hidden.md'
-- SUMMARY.md
-nav:
-- README.md
-- "*"
