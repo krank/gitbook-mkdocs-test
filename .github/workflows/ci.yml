@@ -25,6 +25,6 @@ jobs:
           path: .cache
           restore-keys: |
             mkdocs-material-
-      - run: pip install mkdocs-material awesome-nav
+      - run: pip install mkdocs-material mkdocs-awesome-nav
       - run: python ./gitbook2mkdocs/gitbook2mkdocs.py
       - run: mkdocs gh-deploy --force
