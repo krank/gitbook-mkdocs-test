@@ -1,4 +1,4 @@
-name: ci
+name: convert and deploy mkdocs
 on:
   push:
     branches:
