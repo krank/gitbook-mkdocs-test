@@ -7,6 +7,8 @@
 * This is a thing
 * This is also a thing
 
+<table data-view="cards"><thead><tr><th></th><th data-hidden data-card-cover data-type="image">Cover image</th></tr></thead><tbody><tr><td>Heroic stuff</td><td><a href=".gitbook/assets/image.png">image.png</a></td></tr></tbody></table>
+
 ```csharp
 // Maybe some code?
 Console.WriteLine("HELLO");
