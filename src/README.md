@@ -14,6 +14,8 @@
 Console.WriteLine("HELLO");
 ```
 
+<table data-view="cards"><thead><tr><th></th></tr></thead><tbody><tr><td>Hello</td></tr></tbody></table>
+
 <details>
 
 <summary>Hello</summary>
