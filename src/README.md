@@ -1,6 +1,6 @@
 # First page!
 
-<table data-view="cards"><thead><tr><th></th><th></th><th></th><th></th><th data-hidden data-card-cover data-type="image">Cover image</th></tr></thead><tbody><tr><td>Title</td><td>Extra 1</td><td>Extra 2</td><td>Extra 3</td><td><a href=".gitbook/assets/image.png">image.png</a></td></tr></tbody></table>
+<table data-view="cards"><thead><tr><th></th><th></th><th></th><th></th><th data-hidden data-card-cover data-type="image">Cover image</th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td>Title</td><td>Extra 1</td><td>Extra 2</td><td>Extra 3</td><td><a href=".gitbook/assets/image.png">image.png</a></td><td><a href="https://csharp.progdocs.se/">https://csharp.progdocs.se/</a></td></tr></tbody></table>
 
 
 
